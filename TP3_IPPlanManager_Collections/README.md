@@ -79,4 +79,3 @@ de l’infrastructure
 
 8-Parce que les applications professionnelles manipulent un très grand nombre
 d’objets de manière dynamique.
-
